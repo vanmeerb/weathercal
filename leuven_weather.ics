@@ -17,67 +17,67 @@ DESCRIPTION:Leuven\, Belgium Weather Forecast (hourly details): 2026-11-28
  ️ -3°  | 💨 → 8 kmh  | ☀️ 0.0 mm\n10u  | 🌡️ -2°  | 💨 
  → 10 kmh  | ☀️ 0.0 mm\n11u  | 🌡️ -0°  | 💨 ↘ 13 kmh  | ☀
  ️ 0.0 mm\n12u  | 🌡️ 0°  | 💨 ↘ 13 kmh  | ☀️ 0.0 mm\n13u  |
-  🌡️ 1°  | 💨 ↘ 12 kmh  | ☀️ 0.0 mm\n14u  | 🌡️ 2°  | 
- 💨 ↘ 10 kmh  | ☀️ 0.0 mm\n15u  | 🌡️ 3°  | 💨 ↘ 9 kmh  | 
- ☀️ 0.0 mm\n16u  | 🌡️ 2°  | 💨 ↘ 10 kmh  | ☀️ 0.0 mm\n17u
-   | 🌡️ 2°  | 💨 ↘ 10 kmh  | ☀️ 0.0 mm\n18u  | 🌡️ 1°  |
-  💨 ↘ 9 kmh  | ☀️ 0.0 mm\n19u  | 🌡️ 1°  | 💨 ↘ 9 kmh  | 
- ☀️ 0.0 mm\n20u  | 🌡️ 2°  | 💨 ↘ 11 kmh  | ☀️ 0.0 mm\n21u
-   | 🌡️ 2°  | 💨 ↓ 13 kmh  | ☀️ 0.0 mm\n22u  | 🌡️ 2°  |
-  💨 ↓ 9 kmh  | ☀️ 0.0 mm\n23u  | 🌡️ 1°  | 💨 ↓ 12 kmh  |
-  ☀️ 0.0 mm\n\nUpdated at: 2026-11-28 14:57:55 CET\n\nData source: Open
- -Meteo (https://open-meteo.com/)
+  🌡️ 2°  | 💨 ↘ 15 kmh  | ☀️ 0.0 mm\n14u  | 🌡️ 3°  | 
+ 💨 ↘ 11 kmh  | ☀️ 0.0 mm\n15u  | 🌡️ 3°  | 💨 → 9 kmh  | 
+ ☀️ 0.0 mm\n16u  | 🌡️ 2°  | 💨 → 9 kmh  | ☀️ 0.0 mm\n17u 
+  | 🌡️ 2°  | 💨 ↘ 10 kmh  | ☀️ 0.0 mm\n18u  | 🌡️ 2°  | 
+ 💨 ↘ 13 kmh  | ☀️ 0.0 mm\n19u  | 🌡️ 2°  | 💨 ↘ 10 kmh  |
+  ☀️ 0.0 mm\n20u  | 🌡️ 2°  | 💨 ↘ 13 kmh  | ☀️ 0.0 mm\n21
+ u  | 🌡️ 2°  | 💨 ↓ 14 kmh  | ☀️ 0.0 mm\n22u  | 🌡️ 2°  
+ | 💨 ↓ 11 kmh  | ☀️ 0.0 mm\n23u  | 🌡️ 2°  | 💨 ↓ 13 kmh 
+  | ☀️ 0.0 mm\n\nUpdated at: 2026-11-28 19:38:14 CET\n\nData source: Op
+ en-Meteo (https://open-meteo.com/)
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🌡️ 2–4°C | 🌧️ 5.5mm
+SUMMARY:🌡️ 1–4°C | 🌧️ 6.6mm
 DTSTART;VALUE=DATE:20261129
 UID:leuven-weather-20261129@myscript
 DESCRIPTION:Leuven\, Belgium Weather Forecast (hourly details): 2026-11-29
- \n00u  | 🌡️ 2°  | 💨 ↓ 14 kmh  | ☀️ 0.0 mm\n01u  | 🌡️ 2
- °  | 💨 ↓ 12 kmh  | ☀️ 0.0 mm\n02u  | 🌡️ 2°  | 💨 ↓ 13 
- kmh  | ☀️ 0.0 mm\n03u  | 🌡️ 3°  | 💨 ↓ 13 kmh  | ☀️ 0.0 
- mm\n04u  | 🌡️ 3°  | 💨 ↓ 13 kmh  | ☀️ 0.0 mm\n05u  | 🌡️
-  3°  | 💨 ↓ 14 kmh  | ☀️ 0.0 mm\n06u  | 🌡️ 3°  | 💨 ↓ 1
- 4 kmh  | ☀️ 0.0 mm\n07u  | 🌡️ 4°  | 💨 ↓ 13 kmh  | ☀️ 0.
- 0 mm\n08u  | 🌡️ 4°  | 💨 ↓ 14 kmh  | ☀️ 0.0 mm\n09u  | 🌡
- ️ 4°  | 💨 ↓ 14 kmh  | ☀️ 0.0 mm\n10u  | 🌡️ 3°  | 💨 
- ↓ 12 kmh  | 🌧️ 1.2 mm\n11u  | 🌡️ 3°  | 💨 ↓ 11 kmh  | 
- 🌧️ 1.4 mm\n12u  | 🌡️ 3°  | 💨 ↓ 13 kmh  | 🌧️ 0.8 mm\n1
- 3u  | 🌡️ 3°  | 💨 ↓ 13 kmh  | 🌧️ 0.8 mm\n14u  | 🌡️ 3°
-   | 💨 ↓ 12 kmh  | 🌧️ 1.0 mm\n15u  | 🌡️ 3°  | 💨 ↙ 13 k
- mh  | 🌧️ 0.3 mm\n16u  | 🌡️ 4°  | 💨 ↙ 9 kmh  | ☀️ 0.0 m
- m\n17u  | 🌡️ 4°  | 💨 ↙ 12 kmh  | ☀️ 0.0 mm\n18u  | 🌡️ 
- 4°  | 💨 ↙ 10 kmh  | ☀️ 0.0 mm\n19u  | 🌡️ 4°  | 💨 ↙ 10
-  kmh  | ☀️ 0.0 mm\n20u  | 🌡️ 4°  | 💨 ↙ 9 kmh  | ☀️ 0.0 
- mm\n21u  | 🌡️ 4°  | 💨 ↙ 8 kmh  | ☀️ 0.0 mm\n22u  | 🌡️ 
- 3°  | 💨 ↙ 9 kmh  | ☀️ 0.0 mm\n23u  | 🌡️ 3°  | 💨 ↙ 8 k
- mh  | ☀️ 0.0 mm\n\nUpdated at: 2026-11-28 14:57:55 CET\n\nData source:
-  Open-Meteo (https://open-meteo.com/)
+ \n00u  | 🌡️ 2°  | 💨 ↓ 13 kmh  | ☀️ 0.0 mm\n01u  | 🌡️ 2
+ °  | 💨 ↓ 14 kmh  | ☀️ 0.0 mm\n02u  | 🌡️ 3°  | 💨 ↓ 14 
+ kmh  | ☀️ 0.0 mm\n03u  | 🌡️ 3°  | 💨 ↓ 11 kmh  | ☀️ 0.0 
+ mm\n04u  | 🌡️ 3°  | 💨 ↓ 12 kmh  | 🌧️ 0.2 mm\n05u  | 🌡
+ ️ 2°  | 💨 ↓ 12 kmh  | 🌧️ 0.5 mm\n06u  | 🌡️ 2°  | 💨 
+ ↓ 12 kmh  | 🌧️ 1.6 mm\n07u  | 🌡️ 3°  | 💨 ↓ 10 kmh  | 
+ 🌧️ 0.3 mm\n08u  | 🌡️ 3°  | 💨 ↓ 13 kmh  | 🌧️ 0.1 mm\n0
+ 9u  | 🌡️ 3°  | 💨 ↓ 12 kmh  | 🌧️ 1.2 mm\n10u  | 🌡️ 2°
+   | 💨 ↓ 13 kmh  | 🌧️ 1.2 mm\n11u  | 🌡️ 3°  | 💨 ↓ 12 k
+ mh  | 🌧️ 1.1 mm\n12u  | 🌡️ 3°  | 💨 ↙ 12 kmh  | 🌧️ 0.4
+  mm\n13u  | 🌡️ 3°  | 💨 ↙ 12 kmh  | ☀️ 0.0 mm\n14u  | 🌡
+ ️ 4°  | 💨 ↙ 11 kmh  | ☀️ 0.0 mm\n15u  | 🌡️ 4°  | 💨 
+ ↙ 13 kmh  | ☀️ 0.0 mm\n16u  | 🌡️ 4°  | 💨 ↙ 12 kmh  | ☀
+ ️ 0.0 mm\n17u  | 🌡️ 4°  | 💨 ↙ 10 kmh  | ☀️ 0.0 mm\n18u  |
+  🌡️ 4°  | 💨 ↙ 9 kmh  | ☀️ 0.0 mm\n19u  | 🌡️ 3°  | 
+ 💨 ↙ 10 kmh  | ☀️ 0.0 mm\n20u  | 🌡️ 3°  | 💨 ↙ 9 kmh  | 
+ ☀️ 0.0 mm\n21u  | 🌡️ 2°  | 💨 ↙ 9 kmh  | ☀️ 0.0 mm\n22u 
+  | 🌡️ 2°  | 💨 ↙ 9 kmh  | ☀️ 0.0 mm\n23u  | 🌡️ 1°  | 
+ 💨 ↓ 8 kmh  | ☀️ 0.0 mm\n\nUpdated at: 2026-11-28 19:38:14 CET\n\n
+ Data source: Open-Meteo (https://open-meteo.com/)
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🌡️ 2–8°C | 🌧️ 0.0mm
+SUMMARY:🌡️ 0–7°C | 🌧️ 0.0mm
 DTSTART;VALUE=DATE:20261130
 UID:leuven-weather-20261130@myscript
 DESCRIPTION:Leuven\, Belgium Weather Forecast (hourly details): 2026-11-30
- \n00u  | 🌡️ 2°  | 💨 ↓ 8 kmh  | ☀️ 0.0 mm\n01u  | 🌡️ 2
- °  | 💨 ↙ 7 kmh  | ☀️ 0.0 mm\n02u  | 🌡️ 2°  | 💨 ↓ 7 km
- h  | ☀️ 0.0 mm\n03u  | 🌡️ 2°  | 💨 ↓ 10 kmh  | ☀️ 0.0 mm
- \n04u  | 🌡️ 3°  | 💨 ↙ 11 kmh  | ☀️ 0.0 mm\n05u  | 🌡️ 3
- °  | 💨 ↙ 11 kmh  | ☀️ 0.0 mm\n06u  | 🌡️ 3°  | 💨 ↙ 12 
- kmh  | ☀️ 0.0 mm\n07u  | 🌡️ 3°  | 💨 ↙ 10 kmh  | ☀️ 0.0 
- mm\n08u  | 🌡️ 3°  | 💨 ↙ 10 kmh  | ☀️ 0.0 mm\n09u  | 🌡️
-  3°  | 💨 ↙ 9 kmh  | ☀️ 0.0 mm\n10u  | 🌡️ 4°  | 💨 ↓ 10
-  kmh  | ☀️ 0.0 mm\n11u  | 🌡️ 5°  | 💨 ↓ 10 kmh  | ☀️ 0.0
+ \n00u  | 🌡️ 1°  | 💨 ↓ 7 kmh  | ☀️ 0.0 mm\n01u  | 🌡️ 1
+ °  | 💨 ↓ 8 kmh  | ☀️ 0.0 mm\n02u  | 🌡️ 0°  | 💨 ↓ 9 km
+ h  | ☀️ 0.0 mm\n03u  | 🌡️ 1°  | 💨 ↓ 9 kmh  | ☀️ 0.0 mm\
+ n04u  | 🌡️ 1°  | 💨 ↙ 10 kmh  | ☀️ 0.0 mm\n05u  | 🌡️ 2
+ °  | 💨 ↓ 12 kmh  | ☀️ 0.0 mm\n06u  | 🌡️ 2°  | 💨 ↙ 11 
+ kmh  | ☀️ 0.0 mm\n07u  | 🌡️ 2°  | 💨 ↓ 12 kmh  | ☀️ 0.0 
+ mm\n08u  | 🌡️ 2°  | 💨 ↙ 12 kmh  | ☀️ 0.0 mm\n09u  | 🌡️
+  3°  | 💨 ↙ 9 kmh  | ☀️ 0.0 mm\n10u  | 🌡️ 4°  | 💨 ↓ 11
+  kmh  | ☀️ 0.0 mm\n11u  | 🌡️ 5°  | 💨 ↓ 12 kmh  | ☀️ 0.0
   mm\n12u  | 🌡️ 6°  | 💨 ↙ 12 kmh  | ☀️ 0.0 mm\n13u  | 🌡
- ️ 7°  | 💨 ↙ 12 kmh  | ☀️ 0.0 mm\n14u  | 🌡️ 8°  | 💨 
- ↙ 13 kmh  | ☀️ 0.0 mm\n15u  | 🌡️ 8°  | 💨 ↙ 12 kmh  | ☀
- ️ 0.0 mm\n16u  | 🌡️ 8°  | 💨 ↓ 11 kmh  | ☀️ 0.0 mm\n17u  |
-  🌡️ 7°  | 💨 ↓ 12 kmh  | ☀️ 0.0 mm\n18u  | 🌡️ 7°  | 
- 💨 ↓ 12 kmh  | ☀️ 0.0 mm\n19u  | 🌡️ 6°  | 💨 ↙ 12 kmh  |
-  ☀️ 0.0 mm\n20u  | 🌡️ 6°  | 💨 ↙ 13 kmh  | ☀️ 0.0 mm\n21
- u  | 🌡️ 6°  | 💨 ↙ 12 kmh  | ☀️ 0.0 mm\n22u  | 🌡️ 5°  
- | 💨 ↙ 13 kmh  | ☀️ 0.0 mm\n23u  | 🌡️ 5°  | 💨 ↓ 13 kmh 
-  | ☀️ 0.0 mm\n\nUpdated at: 2026-11-28 14:57:55 CET\n\nData source: Op
+ ️ 6°  | 💨 ↙ 11 kmh  | ☀️ 0.0 mm\n14u  | 🌡️ 7°  | 💨 
+ ↙ 13 kmh  | ☀️ 0.0 mm\n15u  | 🌡️ 7°  | 💨 ↙ 14 kmh  | ☀
+ ️ 0.0 mm\n16u  | 🌡️ 7°  | 💨 ↙ 14 kmh  | ☀️ 0.0 mm\n17u  |
+  🌡️ 6°  | 💨 ↓ 12 kmh  | ☀️ 0.0 mm\n18u  | 🌡️ 6°  | 
+ 💨 ↓ 12 kmh  | ☀️ 0.0 mm\n19u  | 🌡️ 5°  | 💨 ↓ 12 kmh  |
+  ☀️ 0.0 mm\n20u  | 🌡️ 4°  | 💨 ↙ 12 kmh  | ☀️ 0.0 mm\n21
+ u  | 🌡️ 4°  | 💨 ↓ 13 kmh  | ☀️ 0.0 mm\n22u  | 🌡️ 4°  
+ | 💨 ↓ 11 kmh  | ☀️ 0.0 mm\n23u  | 🌡️ 4°  | 💨 ↓ 13 kmh 
+  | ☀️ 0.0 mm\n\nUpdated at: 2026-11-28 19:38:14 CET\n\nData source: Op
  en-Meteo (https://open-meteo.com/)
 END:VEVENT
 BEGIN:VEVENT
@@ -85,7 +85,7 @@ SUMMARY:🌡️ 1–6°C | 🌧️ 0.0mm
 DTSTART;VALUE=DATE:20261201
 UID:leuven-weather-20261201@myscript
 DESCRIPTION:Leuven\, Belgium Weather Forecast (hourly details): 2026-12-01
- \n00u  | 🌡️ 5°  | 💨 ↓ 14 kmh  | ☀️ 0.0 mm\n01u  | 🌡️ 4
+ \n00u  | 🌡️ 4°  | 💨 ↓ 14 kmh  | ☀️ 0.0 mm\n01u  | 🌡️ 4
  °  | 💨 ↓ 14 kmh  | ☀️ 0.0 mm\n02u  | 🌡️ 4°  | 💨 ↓ 13 
  kmh  | ☀️ 0.0 mm\n03u  | 🌡️ 4°  | 💨 ↓ 13 kmh  | ☀️ 0.0 
  mm\n04u  | 🌡️ 4°  | 💨 ↓ 13 kmh  | ☀️ 0.0 mm\n05u  | 🌡️
@@ -103,7 +103,7 @@ DESCRIPTION:Leuven\, Belgium Weather Forecast (hourly details): 2026-12-01
   | ☀️ 0.0 mm\n20u  | 🌡️ 3°  | 💨 ↓ 17 kmh  | ☀️ 0.0 mm\n
  21u  | 🌡️ 3°  | 💨 ↓ 17 kmh  | ☀️ 0.0 mm\n22u  | 🌡️ 4°
    | 💨 ↓ 18 kmh  | ☀️ 0.0 mm\n23u  | 🌡️ 5°  | 💨 ↓ 18 km
- h  | ☀️ 0.0 mm\n\nUpdated at: 2026-11-28 14:57:55 CET\n\nData source: 
+ h  | ☀️ 0.0 mm\n\nUpdated at: 2026-11-28 19:38:14 CET\n\nData source: 
  Open-Meteo (https://open-meteo.com/)
 END:VEVENT
 BEGIN:VEVENT
@@ -129,7 +129,7 @@ DESCRIPTION:Leuven\, Belgium Weather Forecast (hourly details): 2026-12-02
    | 💨 ↙ 25 kmh  | 🌧️ 0.4 mm\n20u  | 🌡️ 8°  | 💨 ↙ 19 k
  mh  | 🌧️ 0.1 mm\n21u  | 🌡️ 8°  | 💨 ← 16 kmh  | 🌧️ 0.1
   mm\n22u  | 🌡️ 8°  | 💨 ↖ 19 kmh  | 🌧️ 0.1 mm\n23u  | 🌡
- ️ 8°  | 💨 ↖ 20 kmh  | 🌧️ 0.1 mm\n\nUpdated at: 2026-11-28 14:
- 57:55 CET\n\nData source: Open-Meteo (https://open-meteo.com/)
+ ️ 8°  | 💨 ↖ 20 kmh  | 🌧️ 0.1 mm\n\nUpdated at: 2026-11-28 19:
+ 38:14 CET\n\nData source: Open-Meteo (https://open-meteo.com/)
 END:VEVENT
 END:VCALENDAR
